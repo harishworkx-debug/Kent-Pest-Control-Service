@@ -1,4 +1,4 @@
-import { Phone, MapPin, Globe, Droplets, Clock } from 'lucide-react';
+import { Phone, MapPin, Globe, Droplets, Clock, ExternalLink } from 'lucide-react';
 import { Logo } from '@/components/Logo';
 import { BUSINESS, SERVICES, SERVICE_AREAS, getServiceUrl, getServiceAreaUrl } from '@/data/business';
 
@@ -126,10 +126,13 @@ export function Footer({ navigate }: FooterProps) {
                   href={BUSINESS.googleMaps}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-2.5 text-sm text-neutral-300 transition-colors hover:text-white"
+                  className="group flex items-start gap-2.5 text-sm text-neutral-300 transition-colors hover:text-white"
                 >
-                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-aqua-400" />
-                  Google Maps Listing
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-aqua-400 group-hover:text-aqua-300" />
+                  <span className="flex items-center gap-1.5">
+                    Verified Google Maps Profile
+                    <ExternalLink className="h-3 w-3 text-neutral-400 group-hover:text-aqua-300" />
+                  </span>
                 </a>
               </li>
             </ul>

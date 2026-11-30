@@ -36,6 +36,7 @@ export function buildLocalBusinessSchema() {
       { '@type': 'City', name: 'Burien, WA' },
     ],
     hasMap: BUSINESS.googleMaps,
+    sameAs: [BUSINESS.googleMaps],
   };
 }
 
@@ -47,6 +48,7 @@ export function buildOrganizationSchema() {
     name: BUSINESS.name,
     url: BUSINESS.website,
     telephone: BUSINESS.phoneRaw,
+    sameAs: [BUSINESS.googleMaps],
     address: {
       '@type': 'PostalAddress',
       streetAddress: BUSINESS.addressStreet,

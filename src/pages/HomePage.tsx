@@ -92,10 +92,16 @@ function Hero({ navigate }: { navigate: (to: string) => void }) {
                 <CheckCircle2 className="h-4 w-4 text-aqua-400" />
                 Based in Kent, WA
               </div>
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="h-4 w-4 text-aqua-400" />
+              <a
+                href={BUSINESS.googleMaps}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-neutral-200 transition-colors hover:text-white underline decoration-aqua-400/50 underline-offset-4"
+                title="View Kent Pest Control Service on Google Maps"
+              >
+                <MapPin className="h-4 w-4 text-aqua-400" />
                 {BUSINESS.address}
-              </div>
+              </a>
             </div>
           </div>
 

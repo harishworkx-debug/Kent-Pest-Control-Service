@@ -10,7 +10,7 @@ export const BUSINESS = {
   addressZip: '98032',
   addressCountry: 'US',
   website: 'https://www.kent-pestcontrol.com/',
-  googleMaps: 'https://maps.app.goo.gl/LXcRpvdV2Lu5Nude6',
+  googleMaps: 'https://maps.app.goo.gl/vEpStvqFZCNq3fcQ9',
   googleMapsEmbed:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2701.6985160038953!2d-122.23909279999998!3d47.3788024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c6b65a049076fd%3A0x62b064cc70007bb6!2sKent%20Pest%20Control%20Service!5e0!3m2!1sen!2sin!4v1794643014499!5m2!1sen!2sin',
   category: 'Water Damage Restoration Service',
