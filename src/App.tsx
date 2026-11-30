@@ -63,13 +63,13 @@ function App() {
 
   // Standalone Landing Page Switcher Logic
   const isStandaloneLanding =
-    path === '/home-page' ||
-    (USE_LANDING_PAGE_AS_HOME &&
-      (path === '/' ||
-       path === '' ||
-       path === '/index.html' ||
-       path === '/home' ||
-       path === '/water-damage-restoration-kent-wa'));
+    USE_LANDING_PAGE_AS_HOME &&
+    (path === '/' ||
+     path === '' ||
+     path === '/index.html' ||
+     path === '/home' ||
+     path === '/home-page' ||
+     path === '/water-damage-restoration-kent-wa');
 
   if (isStandaloneLanding) {
     return <StandaloneLandingPage navigate={navigate} currentPath={path} />;
@@ -77,7 +77,7 @@ function App() {
 
   const renderPage = () => {
     // Static routes
-    if (path === '/') return <HomePage navigate={navigate} />;
+    if (path === '/' || path === '' || path === '/index.html' || path === '/home') return <HomePage navigate={navigate} />;
     if (path === '/about') return <AboutPage navigate={navigate} />;
     if (path === '/services') return <ServicesPage navigate={navigate} />;
     if (path === '/service-areas') return <ServiceAreasPage navigate={navigate} />;
