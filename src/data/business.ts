@@ -1,8 +1,8 @@
 export const BUSINESS = {
   name: 'Kent Pest Control Service',
-  phone: '(253) 523-3921',
-  phoneLink: 'tel:+12535233921',
-  phoneRaw: '+12535233921',
+  phone: '(253) 294-7928',
+  phoneLink: 'tel:+12532947928',
+  phoneRaw: '+12532947928',
   address: '327 5th Ave S, Kent, WA 98032, United States',
   addressStreet: '327 5th Ave S',
   addressCity: 'Kent',
@@ -95,7 +95,7 @@ export const SERVICES: ServiceInfo[] = [
     faqs: [
       {
         q: 'How quickly should I call after discovering water damage?',
-        a: 'It is best to call as soon as you discover water damage. The faster water is removed and drying begins, the less damage occurs. Waiting even a few hours can allow water to seep deeper into building materials and increase the risk of mold. Call Kent Pest Control Service at (253) 523-3921 to discuss your situation.',
+        a: 'It is best to call as soon as you discover water damage. The faster water is removed and drying begins, the less damage occurs. Waiting even a few hours can allow water to seep deeper into building materials and increase the risk of mold. Call Kent Pest Control Service at (253) 294-7928 to discuss your situation.',
       },
       {
         q: 'Can water damage be hidden behind walls?',
@@ -129,7 +129,7 @@ export const SERVICES: ServiceInfo[] = [
       {
         title: 'Rapid Response',
         description:
-          'Call (253) 523-3921 and explain the situation. We discuss the scope of water present and determine the appropriate response.',
+          'Call (253) 294-7928 and explain the situation. We discuss the scope of water present and determine the appropriate response.',
       },
       {
         title: 'Water Extraction',
@@ -150,7 +150,7 @@ export const SERVICES: ServiceInfo[] = [
     faqs: [
       {
         q: 'How fast can water be removed from my property?',
-        a: 'Water removal begins as soon as our team arrives on-site. The extraction equipment we use can remove significant volumes of water efficiently. The key is calling quickly — the sooner we start, the less damage occurs. Call (253) 523-3921 to discuss your situation.',
+        a: 'Water removal begins as soon as our team arrives on-site. The extraction equipment we use can remove significant volumes of water efficiently. The key is calling quickly — the sooner we start, the less damage occurs. Call (253) 294-7928 to discuss your situation.',
       },
       {
         q: 'Is water removal different from water damage restoration?',
@@ -383,7 +383,7 @@ export const SERVICES: ServiceInfo[] = [
       },
       {
         q: 'How long does water damage repair take?',
-        a: 'Repair timelines vary widely depending on the extent of damage. Minor repairs such as replacing a section of drywall may take a day or two. More extensive repairs involving multiple rooms, flooring replacement, and structural work will take longer. Call (253) 523-3921 to discuss your situation.',
+        a: 'Repair timelines vary widely depending on the extent of damage. Minor repairs such as replacing a section of drywall may take a day or two. More extensive repairs involving multiple rooms, flooring replacement, and structural work will take longer. Call (253) 294-7928 to discuss your situation.',
       },
     ],
     relatedServiceSlugs: ['water-damage-restoration', 'structural-drying', 'flood-damage-cleanup', 'water-extraction'],
@@ -436,7 +436,7 @@ export const SERVICES: ServiceInfo[] = [
     faqs: [
       {
         q: 'Is sewage backup considered a health emergency?',
-        a: 'Yes. Sewage water is classified as Category 3 (black water) and contains hazardous bacteria, parasites, and chemical contaminants. Avoid direct contact and call Kent Pest Control Service at (253) 523-3921 for immediate professional cleanup.',
+        a: 'Yes. Sewage water is classified as Category 3 (black water) and contains hazardous bacteria, parasites, and chemical contaminants. Avoid direct contact and call Kent Pest Control Service at (253) 294-7928 for immediate professional cleanup.',
       },
       {
         q: 'Can carpets or drywall be saved after a sewage spill?',
@@ -497,7 +497,7 @@ export const SERVICES: ServiceInfo[] = [
     faqs: [
       {
         q: 'What should I do first if my basement floods?',
-        a: 'First, check for electrical hazards — do not enter standing water if electrical outlets or appliances are submerged. Shut off main power if safely accessible, then call Kent Pest Control Service at (253) 523-3921 for rapid water extraction.',
+        a: 'First, check for electrical hazards — do not enter standing water if electrical outlets or appliances are submerged. Shut off main power if safely accessible, then call Kent Pest Control Service at (253) 294-7928 for rapid water extraction.',
       },
       {
         q: 'Why do basements take longer to dry than upper levels?',
@@ -627,7 +627,7 @@ export const SERVICES: ServiceInfo[] = [
       },
       {
         q: 'How fast can you mobilize for a residential water emergency?',
-        a: 'Immediate response is crucial to prevent secondary water damage to your home. Call (253) 523-3921 right away to speak with our intake team and request emergency residential dispatch.',
+        a: 'Immediate response is crucial to prevent secondary water damage to your home. Call (253) 294-7928 right away to speak with our intake team and request emergency residential dispatch.',
       },
     ],
     relatedServiceSlugs: ['water-damage-restoration', 'water-removal', 'structural-drying', 'flood-damage-cleanup'],

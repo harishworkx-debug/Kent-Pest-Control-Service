@@ -27,7 +27,7 @@ export function HomePage({ navigate }: HomePageProps) {
     <>
       <SEO
         title="Kent Pest Control Service | Water Damage Restoration in Kent, WA"
-        description="Water damage restoration services in Kent, WA. Water removal, extraction, structural drying, flood cleanup, and repairs. Call (253) 523-3921 for restoration services."
+        description="Water damage restoration services in Kent, WA. Water removal, extraction, structural drying, flood cleanup, and repairs. Call (253) 294-7928 for restoration services."
         canonical="/"
         jsonLd={jsonLd}
       />
@@ -73,7 +73,7 @@ function Hero({ navigate }: { navigate: (to: string) => void }) {
             </p>
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
-              <CallButton variant="large" label="Call (253) 523-3921" />
+              <CallButton variant="large" label="Call (253) 294-7928" />
               <a
                 href="/services"
                 onClick={(e) => {
@@ -224,7 +224,7 @@ function RestorationProcessSection() {
     {
       icon: Phone,
       title: 'Call & Discuss',
-      description: 'Call (253) 523-3921 to explain your water damage situation. We discuss the scope and determine the appropriate response.',
+      description: 'Call (253) 294-7928 to explain your water damage situation. We discuss the scope and determine the appropriate response.',
     },
     {
       icon: Droplets,
@@ -541,7 +541,7 @@ function ResidentialHomeownerSection() {
 const homeFaqs = [
   {
     q: 'What services does Kent Pest Control Service offer?',
-    a: 'Kent Pest Control Service provides 10 comprehensive residential water damage restoration services, including water damage restoration, water removal, water extraction, structural drying, flood damage cleanup, water damage repair, sewage backup cleanup, basement flood cleanup, burst pipe water cleanup, and residential water mitigation. We serve Kent, WA and surrounding communities. Call (253) 523-3921 to discuss your specific needs.',
+    a: 'Kent Pest Control Service provides 10 comprehensive residential water damage restoration services, including water damage restoration, water removal, water extraction, structural drying, flood damage cleanup, water damage repair, sewage backup cleanup, basement flood cleanup, burst pipe water cleanup, and residential water mitigation. We serve Kent, WA and surrounding communities. Call (253) 294-7928 to discuss your specific needs.',
   },
   {
     q: 'Where is Kent Pest Control Service located?',
@@ -553,7 +553,7 @@ const homeFaqs = [
   },
   {
     q: 'What should I do immediately after discovering water damage?',
-    a: 'First, ensure your safety. If there is standing water near electrical outlets or panels, do not enter the area. If safe, try to identify and stop the water source if possible. Then call (253) 523-3921 to discuss your situation. The sooner water removal and drying begin, the less damage occurs.',
+    a: 'First, ensure your safety. If there is standing water near electrical outlets or panels, do not enter the area. If safe, try to identify and stop the water source if possible. Then call (253) 294-7928 to discuss your situation. The sooner water removal and drying begin, the less damage occurs.',
   },
   {
     q: 'Do you serve areas outside of Kent, WA?',
@@ -569,6 +569,6 @@ const homeFaqs = [
   },
   {
     q: 'How quickly can mold grow after water damage?',
-    a: 'Mold can begin growing within 24-48 hours after water damage occurs. This is why fast water removal and thorough structural drying are critical. The sooner you call, the better the chances of preventing mold growth and minimizing long-term damage. Call (253) 523-3921 right away.',
+    a: 'Mold can begin growing within 24-48 hours after water damage occurs. This is why fast water removal and thorough structural drying are critical. The sooner you call, the better the chances of preventing mold growth and minimizing long-term damage. Call (253) 294-7928 right away.',
   },
 ];

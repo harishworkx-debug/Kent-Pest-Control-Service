@@ -23,7 +23,7 @@ export function ServiceAreasPage({ navigate }: ServiceAreasPageProps) {
     <>
       <SEO
         title="Service Areas | Kent Pest Control Service — Kent, WA"
-        description="Water damage restoration services available in Kent, WA and surrounding communities including Renton, Auburn, Covington, Federal Way, Tukwila, SeaTac, and more. Call (253) 523-3921."
+        description="Water damage restoration services available in Kent, WA and surrounding communities including Renton, Auburn, Covington, Federal Way, Tukwila, SeaTac, and more. Call (253) 294-7928."
         canonical="/service-areas"
         jsonLd={jsonLd}
       />
@@ -130,7 +130,7 @@ export function ServiceAreasPage({ navigate }: ServiceAreasPageProps) {
 const areaFaqs = [
   {
     q: 'What areas does Kent Pest Control Service cover?',
-    a: 'Our primary service area is Kent, WA. We also serve surrounding Washington communities including Renton, Auburn, Covington, Federal Way, Tukwila, SeaTac, Des Moines, Maple Valley, and Burien. Call (253) 523-3921 to confirm we can help in your specific location.',
+    a: 'Our primary service area is Kent, WA. We also serve surrounding Washington communities including Renton, Auburn, Covington, Federal Way, Tukwila, SeaTac, Des Moines, Maple Valley, and Burien. Call (253) 294-7928 to confirm we can help in your specific location.',
   },
   {
     q: 'Is Kent, WA your primary service area?',
@@ -138,7 +138,7 @@ const areaFaqs = [
   },
   {
     q: 'How do I know if you serve my city?',
-    a: 'If your city is listed on our service areas page, we likely serve your area. However, we recommend calling (253) 523-3921 to confirm service availability for your specific location and discuss your needs.',
+    a: 'If your city is listed on our service areas page, we likely serve your area. However, we recommend calling (253) 294-7928 to confirm service availability for your specific location and discuss your needs.',
   },
   {
     q: 'Are all services available in every service area?',

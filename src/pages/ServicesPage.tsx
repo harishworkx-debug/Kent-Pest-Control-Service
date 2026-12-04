@@ -24,7 +24,7 @@ export function ServicesPage({ navigate }: ServicesPageProps) {
     <>
       <SEO
         title="Water Damage Restoration Services | Kent, WA"
-        description="Professional water damage restoration services in Kent, WA — water removal, water extraction, structural drying, flood damage cleanup, and water damage repair. Call (253) 523-3921."
+        description="Professional water damage restoration services in Kent, WA — water removal, water extraction, structural drying, flood damage cleanup, and water damage repair. Call (253) 294-7928."
         canonical="/services"
         jsonLd={jsonLd}
       />

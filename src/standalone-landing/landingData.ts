@@ -41,16 +41,16 @@ export const LANDING_DATA = {
   kentZips: ['98030', '98031', '98032', '98035', '98042', '98064'],
 
   // Verified Contact Facts
-  phone: '(253) 523-3921',
-  phoneLink: 'tel:+12535233921',
-  phoneRaw: '+12535233921',
+  phone: '(253) 294-7928',
+  phoneLink: 'tel:+12532947928',
+  phoneRaw: '+12532947928',
   hours: 'Emergency Phone Routing Available (24/7)*',
   coverageRadius: 'Serving Homeowners Across Kent, WA & Surrounding King County Communities',
 
   // Compliance Disclaimers
   availabilityDisclaimer:
     '*24/7 Availability & Response Disclaimer: Emergency phone routing is open 24 hours a day, 7 days a week for homeowner inquiries. Actual physical response times, on-site arrival, and service dispatch are subject to local technician availability, severe regional weather events, and scheduling capacity, and are not guaranteed.',
-  
+
   serviceProviderDisclaimer:
     'LEGAL & ADVERTISING DISCLOSURE: kent-pestcontrol.com is an independent referral and marketing service designed to assist residential homeowners in connecting with local third-party water damage restoration and mold remediation service contractors. All contractors are independent service providers, and this website does not warrant, guarantee, or assume liability for any services, estimates, or work performed. It is the sole responsibility of the homeowner to verify that any contractor hired possesses appropriate state and local licenses, insurance, and bonds required for the specific scope of work performed. Any individuals, actors, or models appearing on this website are for conceptual and illustrative purposes only and do not represent actual employees, contractors, or specific project outcomes.',
 

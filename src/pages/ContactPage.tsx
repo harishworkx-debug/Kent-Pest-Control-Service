@@ -23,7 +23,7 @@ export function ContactPage({ navigate }: ContactPageProps) {
     <>
       <SEO
         title="Contact Us | Kent Pest Control Service — Kent, WA"
-        description="Contact Kent Pest Control Service for water damage restoration in Kent, WA. Call (253) 523-3921. Located at 327 5th Ave S, Kent, WA 98032. Phone calls only — no forms."
+        description="Contact Kent Pest Control Service for water damage restoration in Kent, WA. Call (253) 294-7928. Located at 327 5th Ave S, Kent, WA 98032. Phone calls only — no forms."
         canonical="/contact"
         jsonLd={jsonLd}
       />

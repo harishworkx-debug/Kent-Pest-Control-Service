@@ -12,7 +12,7 @@ export function NotFoundPage({ navigate }: NotFoundPageProps) {
     <>
       <SEO
         title="Page Not Found | Kent Pest Control Service"
-        description="The page you are looking for could not be found. Call (253) 523-3921 for water damage restoration services in Kent, WA."
+        description="The page you are looking for could not be found. Call (253) 294-7928 for water damage restoration services in Kent, WA."
         canonical="/404"
       />
 
