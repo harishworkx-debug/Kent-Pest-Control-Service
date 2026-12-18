@@ -70,29 +70,46 @@ for (const area of serviceAreas) {
 `;
 }
 
-xml += `
-  <!-- Services & Location Combination Pages (${services.length * serviceAreas.length}) -->
-`;
+const clusterServicesForAllAreas = new Set([
+  'water-damage-restoration', // Cluster A: Primary restoration intent
+  'sewage-backup-cleanup',    // Cluster C: Distinct sewage cleanup intent
+  'burst-pipe-water-cleanup', // Cluster D: Pipe / leak repair intent
+]);
 
+const comboUrls = [];
 for (const service of services) {
   for (const area of serviceAreas) {
     const isPrimary = area === 'kent-wa';
-    xml += `  <url>
-    <loc>${domain}/${service}-${area}</loc>
+    if (isPrimary || clusterServicesForAllAreas.has(service)) {
+      comboUrls.push({
+        loc: `${domain}/${service}-${area}`,
+        priority: isPrimary ? '0.9' : '0.8',
+      });
+    }
+  }
+}
+
+xml += `
+  <!-- Consolidated High-Intent Service & Location Pages (${comboUrls.length}) -->
+`;
+
+for (const item of comboUrls) {
+  xml += `  <url>
+    <loc>${item.loc}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>${isPrimary ? '0.9' : '0.8'}</priority>
+    <priority>${item.priority}</priority>
   </url>
 `;
-  }
 }
 
 xml += `</urlset>
 `;
 
+const totalUrls = staticPages.length + serviceAreas.length + comboUrls.length;
 const publicPath = path.join(__dirname, '..', 'public', 'sitemap.xml');
 fs.writeFileSync(publicPath, xml, 'utf8');
-console.log(`Generated sitemap at ${publicPath} with ${staticPages.length + serviceAreas.length + (services.length * serviceAreas.length)} URLs`);
+console.log(`Generated consolidated sitemap at ${publicPath} with ${totalUrls} URLs`);
 
 const distPath = path.join(__dirname, '..', 'dist', 'sitemap.xml');
 if (fs.existsSync(path.dirname(distPath))) {
