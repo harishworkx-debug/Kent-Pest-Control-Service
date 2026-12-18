@@ -37,6 +37,18 @@ export function buildLocalBusinessSchema() {
     ],
     hasMap: BUSINESS.googleMaps,
     sameAs: [BUSINESS.googleMaps],
+    knowsAbout: [
+      'Water Damage Restoration',
+      'Water Removal',
+      'Water Extraction',
+      'Structural Drying',
+      'Sewage Backup Cleanup',
+      'Water Leak Repair',
+      'Water Leak Detection',
+      'Basement Flood Cleanup',
+      'Burst Pipe Water Cleanup',
+      'Flood Damage Cleanup',
+    ],
   };
 }
 

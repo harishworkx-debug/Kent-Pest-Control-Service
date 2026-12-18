@@ -68,8 +68,9 @@ function Hero({ navigate }: { navigate: (to: string) => void }) {
             </h1>
 
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-200 text-pretty">
-              Contact Kent Pest Control Service to discuss your property restoration needs and available
-              services in Kent and surrounding communities.
+              Kent Pest Control Service is Kent, WA&apos;s dedicated Water Damage Restoration Service —
+              providing rapid water removal, sewage cleanup, leak detection &amp; repair, and structural
+              drying across Kent, Des Moines, Tukwila, Burien, and South King County.
             </p>
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -561,7 +562,7 @@ const homeFaqs = [
   },
   {
     q: 'Why is the company called "Kent Pest Control Service" if it provides water damage restoration?',
-    a: 'The business name is the registered name of the company, but our actual service category is Water Damage Restoration Service, as listed with our business information. We provide professional water damage restoration services to the Kent, WA community.',
+    a: 'Kent Pest Control Service is our registered business and Google Business Profile name, while our primary service category and core expertise is Water Damage Restoration Service — including water removal, sewage cleanup, water leak repair, basement flood cleanup, and structural drying across Kent, Des Moines, Tukwila, Burien, and King County, WA.',
   },
   {
     q: 'What is the water damage restoration process?',
