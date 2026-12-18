@@ -106,7 +106,15 @@ export const SERVICES: ServiceInfo[] = [
         a: 'The timeline depends on the extent of damage, the amount of water, and the materials affected. Water removal may take hours, while structural drying typically takes several days. Full restoration including repairs may take longer. Call us to discuss the specifics of your situation.',
       },
     ],
-    relatedServiceSlugs: ['water-removal', 'structural-drying', 'flood-damage-cleanup', 'water-damage-repair'],
+    relatedServiceSlugs: [
+      'water-removal',
+      'water-extraction',
+      'sewage-backup-cleanup',
+      'flood-damage-cleanup',
+      'burst-pipe-water-cleanup',
+      'structural-drying',
+      'basement-flood-cleanup',
+    ],
   },
   {
     slug: 'water-removal',
