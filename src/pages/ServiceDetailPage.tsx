@@ -28,8 +28,13 @@ export function ServiceDetailPage({ serviceSlug, navigate }: ServiceDetailPagePr
     .filter((s): s is NonNullable<typeof s> => s !== undefined);
 
   const serviceUrl = getServiceUrl(service.slug);
-  const seoTitle = `${service.name} in Kent, WA | Kent Pest Control Service`;
-  const seoDesc = `${service.description} Call ${BUSINESS.phone} for professional ${service.name.toLowerCase()} services in Kent, WA and surrounding communities.`;
+  const isPrimaryMoneyPage = service.slug === 'water-damage-restoration';
+  const seoTitle = isPrimaryMoneyPage
+    ? 'Water Damage Restoration Kent WA | Water Removal & Drying'
+    : `${service.name} in Kent, WA | Kent Pest Control Service`;
+  const seoDesc = isPrimaryMoneyPage
+    ? 'Need water damage restoration in Kent, WA? Learn about water removal, water extraction, structural drying and cleanup services. Call to discuss your property damage.'
+    : `${service.description} Call ${BUSINESS.phone} for professional ${service.name.toLowerCase()} services in Kent, WA and surrounding communities.`;
 
   const jsonLd = [
     buildServiceSchema(service),
