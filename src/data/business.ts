@@ -54,7 +54,7 @@ export const SERVICES: ServiceInfo[] = [
     description:
       'Complete water damage restoration for homeowners and residential properties in Kent, WA — from initial assessment through final repairs.',
     longDescription:
-      'Water damage can strike at any time, whether from a burst pipe, appliance failure, roof leak, or severe weather. Kent Pest Control Service provides comprehensive water damage restoration services to property owners throughout Kent and the surrounding Washington communities. Our restoration process addresses every phase of water damage — from water removal and structural drying to repairs and final restoration. We work to minimize further damage, reduce the risk of mold growth, and help return your property to its pre-loss condition.',
+      'Water damage can strike at any time, whether from a burst pipe, appliance failure, roof leak, or severe weather. Kent Pest Control Service provides comprehensive water damage restoration services in Kent, WA and surrounding communities including Des Moines, Burien, Auburn, Renton, Tukwila, and Federal Way. Our restoration process addresses every phase — from emergency water removal and deep water extraction to structural drying, flood cleanup, and final repairs. We work to minimize further damage, reduce the risk of mold growth, and help return your property to its pre-loss condition.',
     image: 'https://images.pexels.com/photos/5317154/pexels-photo-5317154.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     imageAlt: 'Interior of a home undergoing restoration after water damage',
     problems: [
@@ -393,9 +393,9 @@ export const SERVICES: ServiceInfo[] = [
     name: 'Sewage Backup Cleanup',
     shortName: 'Sewage Cleanup',
     description:
-      'Emergency sewage backup cleanup, hazardous waste removal, and deep sanitization for properties in Kent, WA.',
+      'Emergency sewage cleanup, sewage backup cleanup, hazardous waste removal, and deep sanitization for properties in Kent, WA.',
     longDescription:
-      'Sewage backups introduce hazardous black water containing harmful pathogens, bacteria, and viruses into living and working spaces. Kent Pest Control Service provides professional sewage backup cleanup and decontamination across Kent, WA and nearby Washington communities. We quickly contain the contamination, safely extract toxic wastewater, dispose of non-salvageable porous items, apply hospital-grade disinfectants, and complete structural drying to make your building safe once again.',
+      'Sewage backups introduce hazardous black water containing harmful pathogens, bacteria, and viruses into living spaces. Kent Pest Control Service provides professional sewage cleanup and sewage backup decontamination across Kent, WA, Renton, Maple Valley, and nearby South King County communities. We quickly contain the contamination, safely extract toxic wastewater, dispose of non-salvageable porous items, apply EPA-registered disinfectants, and complete structural drying to make your home safe once again.',
     image: 'https://images.pexels.com/photos/5691544/pexels-photo-5691544.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     imageAlt: 'Restoration technician in protective gear cleaning and sanitizing contaminated area after sewage backup',
     problems: [
@@ -515,9 +515,9 @@ export const SERVICES: ServiceInfo[] = [
     name: 'Burst Pipe Water Cleanup',
     shortName: 'Burst Pipe Cleanup',
     description:
-      'Fast-response water removal and structural drying for frozen or burst plumbing pipes in Kent, WA.',
+      'Fast-response water removal, moisture leak detection, and structural drying for burst pipes and water leak damage in Kent, WA.',
     longDescription:
-      'A burst or ruptured water pipe can release hundreds of gallons of pressurized water in a matter of minutes, soaking ceilings, walls, and flooring across multiple floors. Kent Pest Control Service specializes in burst pipe water cleanup in Kent, WA and nearby areas. Whether caused by winter freeze-ups, elevated water pressure, or aging pipe materials, our team stops further spread, extracts standing water, dries hidden cavities, and restores your property.',
+      'A burst or leaking water pipe can release hundreds of gallons of pressurized water, soaking ceilings, walls, and flooring across multiple floors. Kent Pest Control Service specializes in burst pipe water cleanup and water leak damage restoration in Kent, Tukwila, Burien, SeaTac, Des Moines, and nearby areas. While a licensed plumber handles pipe or main line repairs, our restoration team uses thermal moisture leak detection to trace hidden water, extracts standing water, dries wall cavities, and restores your property.',
     image: 'https://images.pexels.com/photos/5691653/pexels-photo-5691653.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     imageAlt: 'Plumbing pipe burst repair and wall cavity drying in a residential property',
     problems: [
