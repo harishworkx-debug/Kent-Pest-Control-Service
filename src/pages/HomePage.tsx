@@ -26,8 +26,8 @@ export function HomePage({ navigate }: HomePageProps) {
   return (
     <>
       <SEO
-        title="Kent Pest Control Service | Water Damage Restoration in Kent, WA"
-        description="Water damage restoration services in Kent, WA. Water removal, extraction, structural drying, flood cleanup, and repairs. Call (253) 294-7928 for restoration services."
+        title="Water Damage Restoration in Kent, WA | Emergency Water Removal & Drying"
+        description="Need water damage restoration in Kent, WA? Get help with water removal, water extraction, flood cleanup and structural drying. Contact our team for assistance."
         canonical="/"
         jsonLd={jsonLd}
       />
@@ -64,7 +64,7 @@ function Hero({ navigate }: { navigate: (to: string) => void }) {
             </div>
 
             <h1 className="mt-6 text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1] text-balance">
-              Water Damage Restoration Services in Kent, WA
+              Professional Water Damage Restoration in Kent, WA
             </h1>
 
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-200 text-pretty">
