@@ -95,6 +95,71 @@ export function ServiceDetailPage({ serviceSlug, navigate }: ServiceDetailPagePr
         </div>
       </section>
 
+      {isPrimaryMoneyPage && (
+        <section className="bg-neutral-50 border-y border-neutral-200/70 py-14 lg:py-16">
+          <div className="container-page">
+            <div className="mx-auto max-w-4xl space-y-8">
+              <div className="rounded-2xl bg-white p-6 sm:p-8 ring-1 ring-neutral-200/60">
+                <p className="text-base leading-relaxed text-neutral-700 text-pretty">
+                  Unexpected water damage can affect your floors, walls, ceilings and personal belongings. Whether the problem comes from a burst pipe, plumbing leak, appliance failure or flooding, addressing excess water quickly can help limit further property damage.
+                </p>
+                <p className="mt-4 text-base leading-relaxed text-neutral-700 text-pretty">
+                  Kent Pest Control Service provides water damage assistance in Kent, Washington, with services focused on water removal, affected-area cleanup and structural drying, subject to the services confirmed by the company.
+                </p>
+              </div>
+
+              <div className="grid gap-6 md:grid-cols-3">
+                <div className="rounded-2xl bg-white p-6 ring-1 ring-neutral-200/60">
+                  <h2 className="text-lg font-bold text-navy-700">
+                    Water Removal and Water Extraction in Kent
+                  </h2>
+                  <p className="mt-3 text-sm leading-relaxed text-neutral-600 text-pretty">
+                    Standing water can spread into flooring, carpets and other building materials. Proper water extraction is an important first step in the restoration process.
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-neutral-600 text-pretty">
+                    Our water removal process includes an assessment of the affected areas, removal of accessible standing water and evaluation of materials that may require additional drying.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl bg-white p-6 ring-1 ring-neutral-200/60">
+                  <h2 className="text-lg font-bold text-navy-700">
+                    Water Damage Cleanup After a Burst Pipe
+                  </h2>
+                  <p className="mt-3 text-sm leading-relaxed text-neutral-600 text-pretty">
+                    A burst pipe can release water into walls, ceilings, floors and other areas of a property. Identifying the affected areas and addressing the source of the leak are important before restoration work begins.
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-neutral-600 text-pretty">
+                    If your property has experienced water damage in Kent, contact our team to discuss the situation and available assistance.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl bg-white p-6 ring-1 ring-neutral-200/60">
+                  <h2 className="text-lg font-bold text-navy-700">
+                    Structural Drying and Moisture Assessment
+                  </h2>
+                  <p className="mt-3 text-sm leading-relaxed text-neutral-600 text-pretty">
+                    Removing visible water does not necessarily mean that a building is completely dry. Moisture can remain inside carpets, drywall and other building materials.
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-neutral-600 text-pretty">
+                    A proper drying plan assesses affected materials and determines whether additional drying, cleaning or repairs are needed.
+                  </p>
+                </div>
+              </div>
+
+              <div className="rounded-2xl bg-navy-700 p-6 sm:p-8 text-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                <div>
+                  <h2 className="text-xl font-bold">Need Water Damage Assistance in Kent, WA?</h2>
+                  <p className="mt-1 text-sm text-neutral-200">
+                    Contact Kent Pest Control Service to confirm available services and discuss the water damage affecting your property.
+                  </p>
+                </div>
+                <CallButton variant="default" label={`Call ${BUSINESS.phone}`} />
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Common Problems */}
       <section className="bg-neutral-50 py-16 lg:py-20">
         <div className="container-page">
