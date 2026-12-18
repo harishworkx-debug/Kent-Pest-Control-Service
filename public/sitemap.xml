@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Core Static Pages (7) -->
+  <!-- Core Static Pages (11) -->
   <url>
     <loc>https://www.kent-pestcontrol.com/</loc>
     <lastmod>2026-12-18</lastmod>
@@ -30,6 +30,30 @@
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kent-pestcontrol.com/blog</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kent-pestcontrol.com/blog/what-to-do-after-water-damage-kent-wa</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kent-pestcontrol.com/blog/burst-pipe-water-damage-kent-wa</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.kent-pestcontrol.com/blog/water-removal-vs-water-extraction</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://www.kent-pestcontrol.com/privacy-policy</loc>

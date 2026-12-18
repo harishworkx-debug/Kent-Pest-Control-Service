@@ -10,6 +10,10 @@ const staticPages = [
   { path: '/service-areas', priority: '0.9', changefreq: 'weekly' },
   { path: '/about', priority: '0.8', changefreq: 'monthly' },
   { path: '/contact', priority: '0.8', changefreq: 'monthly' },
+  { path: '/blog', priority: '0.8', changefreq: 'weekly' },
+  { path: '/blog/what-to-do-after-water-damage-kent-wa', priority: '0.75', changefreq: 'monthly' },
+  { path: '/blog/burst-pipe-water-damage-kent-wa', priority: '0.75', changefreq: 'monthly' },
+  { path: '/blog/water-removal-vs-water-extraction', priority: '0.75', changefreq: 'monthly' },
   { path: '/privacy-policy', priority: '0.3', changefreq: 'yearly' },
   { path: '/terms-and-conditions', priority: '0.3', changefreq: 'yearly' },
 ];

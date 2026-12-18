@@ -9,6 +9,8 @@ import { ServiceAreasPage } from '@/pages/ServiceAreasPage';
 import { ContactPage } from '@/pages/ContactPage';
 import { PrivacyPolicyPage } from '@/pages/PrivacyPolicyPage';
 import { TermsPage } from '@/pages/TermsPage';
+import { BlogPage } from '@/pages/BlogPage';
+import { getBlogPost } from '@/data/blog';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { ServiceDetailPage } from '@/pages/ServiceDetailPage';
 import { ServiceAreaPage } from '@/pages/ServiceAreaPage';
@@ -84,6 +86,13 @@ function App() {
     if (path === '/contact') return <ContactPage navigate={navigate} />;
     if (path === '/privacy-policy') return <PrivacyPolicyPage navigate={navigate} />;
     if (path === '/terms-and-conditions') return <TermsPage navigate={navigate} />;
+    if (path === '/blog') return <BlogPage navigate={navigate} />;
+    if (path.startsWith('/blog/')) {
+      const blogSlug = path.replace('/blog/', '');
+      if (getBlogPost(blogSlug)) {
+        return <BlogPage slug={blogSlug} navigate={navigate} />;
+      }
+    }
 
     // Service detail: /services/{service-slug} (render while redirect occurs)
     if (path.startsWith('/services/')) {
