@@ -78,14 +78,13 @@ const clusterServicesForAllAreas = new Set([
 
 const comboUrls = [];
 for (const service of services) {
+  if (!clusterServicesForAllAreas.has(service)) continue;
   for (const area of serviceAreas) {
     const isPrimary = area === 'kent-wa';
-    if (isPrimary || clusterServicesForAllAreas.has(service)) {
-      comboUrls.push({
-        loc: `${domain}/${service}-${area}`,
-        priority: isPrimary ? '0.9' : '0.8',
-      });
-    }
+    comboUrls.push({
+      loc: `${domain}/${service}-${area}`,
+      priority: isPrimary ? '0.9' : '0.8',
+    });
   }
 }
 
