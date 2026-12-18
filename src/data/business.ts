@@ -641,7 +641,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Kent, WA',
     shortName: 'Kent',
     description:
-      'As a Kent-based restoration service, we provide water damage restoration services directly to homeowners and residential properties throughout the city of Kent, Washington.',
+      'As our primary service hub, we provide water damage restoration in Kent, WA — including rapid water removal, deep water extraction, and structural drying for homes across East Hill, West Hill, and the Kent Valley.',
     geo: { lat: 47.3788, lng: -122.2391 },
   },
   {
@@ -650,7 +650,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Renton, WA',
     shortName: 'Renton',
     description:
-      'We extend our water damage restoration services to property owners in Renton, WA, a neighboring community just north of Kent.',
+      'We provide water damage restoration in Renton, WA, helping homeowners with emergency water cleanup, sewage cleanup, and structural drying near the Cedar River and Highlands.',
     geo: { lat: 47.4828, lng: -122.2031 },
   },
   {
@@ -659,7 +659,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Auburn, WA',
     shortName: 'Auburn',
     description:
-      'Our water damage restoration services are available to homeowners and residential properties in Auburn, WA, located just south of Kent.',
+      'Our water damage restoration in Auburn, WA supports residential properties with flood cleanup, high-capacity water extraction, and basement drying throughout the Green River Valley.',
     geo: { lat: 47.3073, lng: -122.2285 },
   },
   {
@@ -668,7 +668,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Covington, WA',
     shortName: 'Covington',
     description:
-      'Covington, WA residents and homeowners can access our water damage restoration services for their property restoration needs.',
+      'Covington, WA homeowners can rely on our water damage restoration services for prompt water mitigation, storm flood cleanup, and moisture control.',
     geo: { lat: 47.3612, lng: -122.1062 },
   },
   {
@@ -677,7 +677,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Federal Way, WA',
     shortName: 'Federal Way',
     description:
-      'We serve property owners in Federal Way, WA with professional water damage restoration and cleanup services.',
+      'We serve homeowners in Federal Way, WA with water damage restoration, residential flood damage cleanup, and structural water mitigation.',
     geo: { lat: 47.3223, lng: -122.3126 },
   },
   {
@@ -686,7 +686,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Tukwila, WA',
     shortName: 'Tukwila',
     description:
-      'Tukwila, WA property owners can rely on our water damage restoration services for water removal, drying, and repair.',
+      'Tukwila, WA property owners can rely on our water damage restoration team for water leak damage cleanup, moisture detection, and emergency water cleanup.',
     geo: { lat: 47.4693, lng: -122.2437 },
   },
   {
@@ -695,7 +695,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'SeaTac, WA',
     shortName: 'SeaTac',
     description:
-      'Our water damage restoration services extend to homeowners and residential properties in SeaTac, WA, serving the community near Seattle-Tacoma International Airport.',
+      'Our water damage restoration in SeaTac, WA delivers fast water removal, residential water cleanup, and structural drying for homes near Seattle-Tacoma International Airport.',
     geo: { lat: 47.4438, lng: -122.2954 },
   },
   {
@@ -704,7 +704,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Des Moines, WA',
     shortName: 'Des Moines',
     description:
-      'Des Moines, WA residents and homeowners can access our water damage restoration services along the Puget Sound waterfront.',
+      'Des Moines, WA residents can access our water damage restoration services for water damage repair, rapid water removal, and coastal moisture drying along Puget Sound.',
     geo: { lat: 47.4018, lng: -122.3243 },
   },
   {
@@ -713,7 +713,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Maple Valley, WA',
     shortName: 'Maple Valley',
     description:
-      'We provide water damage restoration services to property owners in Maple Valley, WA, southeast of Kent.',
+      'We provide water damage restoration in Maple Valley, WA, assisting homeowners with emergency water removal, sewage cleanup, and crawl space drying.',
     geo: { lat: 47.3943, lng: -122.0457 },
   },
   {
@@ -722,7 +722,7 @@ export const SERVICE_AREAS: ServiceAreaInfo[] = [
     name: 'Burien, WA',
     shortName: 'Burien',
     description:
-      'Burien, WA property owners can contact us for water damage restoration, water removal, and structural drying services.',
+      'Burien, WA homeowners can contact us for water damage restoration, water leak damage cleanup, storm flood cleanup, and structural drying services.',
     geo: { lat: 47.4704, lng: -122.3406 },
   },
 ];
